@@ -1,0 +1,17 @@
+
+[
+  {
+    "id": 1,
+    "title": "Sunset Beach",
+    "type": "image",
+    "thumbnail": "/thumbs/sunset.jpg",
+    "download": "https://drive.google.com/file/d/1D0hw4XJIxSMFQ4vUwLFsccm354itnFFE/view?usp=share_link"
+  },
+  {
+    "id": 2,
+    "title": "City Timelapse",
+    "type": "video",
+    "thumbnail": "/thumbs/city.jpg",
+    "download": "https://drive.google.com/file/d/1D0hw4XJIxSMFQ4vUwLFsccm354itnFFE/view?usp=share_link"
+  }
+]
